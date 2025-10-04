@@ -1,0 +1,3 @@
+hi hello my name is sanjay iam creating this file for git hub practice
+
+now iam changing this file to check this is gone to unstaged file
